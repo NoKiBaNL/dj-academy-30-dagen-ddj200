@@ -1,0 +1,4 @@
+assets/rekordbox/*.png
+assets/rekordbox/*.jpg
+assets/eigen/
+.DS_Store
